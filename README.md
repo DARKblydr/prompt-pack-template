@@ -1,4 +1,6 @@
-﻿# AI Creative Prompt Pack — template
+﻿**🇬🇧 English** · [🇷🇺 Русский](README.ru.md)
+
+# AI Creative Prompt Pack — template
 
 A structured, model-agnostic template for turning a product description into a pack of short-form ad prompts (TikTok / Reels / Shorts).
 
