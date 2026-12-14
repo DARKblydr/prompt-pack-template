@@ -1,3 +1,5 @@
+﻿**🇬🇧 English** · [🇷🇺 Русский](template.ru.md)
+
 # Template: creative prompt pack (v1)
 
 ## System prompt (short version)
