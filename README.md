@@ -2,6 +2,10 @@
 
 # AI Creative Prompt Pack — template
 
+[![Release](https://img.shields.io/github/v/release/DARKblydr/prompt-pack-template)](https://github.com/DARKblydr/prompt-pack-template/releases)
+[![License: MIT](https://img.shields.io/badge/license-MIT-00e5ff)](LICENSE)
+![AI Creative Pipeline](assets/banner-3.jpg)
+
 A structured, model-agnostic template for turning a product description into a pack of short-form ad prompts (TikTok / Reels / Shorts).
 
 It defines the JSON contract we use in the desktop tool **AI Creative Pipeline** (Windows): 5+ concepts, hooks, second-by-second scripts, on-screen text, CTA, RU + EN prompts, banner prompts, plus a deterministic quality score.
