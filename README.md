@@ -1,10 +1,10 @@
-# AI Creative Prompt Pack — template
+﻿# AI Creative Prompt Pack — template
 
 A structured, model-agnostic template for turning a product description into a pack of short-form ad prompts (TikTok / Reels / Shorts).
 
 It defines the JSON contract we use in the desktop tool **AI Creative Pipeline** (Windows): 5+ concepts, hooks, second-by-second scripts, on-screen text, CTA, RU + EN prompts, banner prompts, plus a deterministic quality score.
 
-- Landing: <!-- вставьте ссылку на landing.html -->
+- Landing: http://5.42.107.104:8097/
 - Telegram bot (7-day key): https://t.me/prostoBrut_bot
 
 ## Why a schema
